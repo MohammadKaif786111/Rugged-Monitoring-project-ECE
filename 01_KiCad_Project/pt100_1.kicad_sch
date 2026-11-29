@@ -2368,7 +2368,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 92.71 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2400,7 +2400,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 92.71 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2527,7 +2527,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 10V X7R"
 			(at 204.47 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2610,7 +2610,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 10V X7R"
 			(at 189.23 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2771,7 +2771,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 92.71 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2803,7 +2803,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 92.71 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -3122,7 +3122,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 92.71 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3154,7 +3154,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 92.71 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3376,25 +3376,25 @@
 		(fields_autoplaced yes)
 		(uuid "b2f579e7-2ef7-4644-a08d-cc797c5e1c98")
 		(property "Reference" "C9"
-			(at 152.4 99.0599 0)
+			(at 160.02 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100nF"
-			(at 152.4 101.5999 0)
+		(property "Value" "100nF 100V X7R"
+			(at 160.02 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -3811,7 +3811,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "400R 0.05% 5ppm/C 0.125W"
+		(property "Value" "400Ω"
 			(at 163.83 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3844,7 +3844,7 @@
 				)
 			)
 		)
-		(property "Description" "Precision Thin-Film Reference Resistor, 400 Ohm, ±0.05%, ±5ppm/°C, 0.125W"
+		(property "Description" "Precision Thin-Film Resistor, ±0.05%, ±5ppm/°C, 0.125W"
 			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3892,7 +3892,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 92.71 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +3924,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 92.71 97.79 0)
 			(hide yes)
 			(show_name no)

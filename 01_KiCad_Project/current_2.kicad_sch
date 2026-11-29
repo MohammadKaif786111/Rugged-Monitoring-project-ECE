@@ -1915,7 +1915,7 @@
 				)
 			)
 		)
-		(property "Value" "75R  0.1%  25ppm/c  0.25W"
+		(property "Value" "75Ω"
 			(at 214.63 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1947,7 +1947,7 @@
 				)
 			)
 		)
-		(property "Description" "75Ω Thin-Film Precision Resistor, ±0.1%, ±25ppm/°C, 0.25W"
+		(property "Description" "Precision Thin-Film Resistor, ±0.1%, ±25ppm/°C, 0.25W"
 			(at 214.63 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2515,7 +2515,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 10V X7R"
 			(at 165.1 66.0401 0)
 			(show_name no)
 			(do_not_autoplace no)

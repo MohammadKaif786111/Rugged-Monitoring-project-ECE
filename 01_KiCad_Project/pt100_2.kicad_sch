@@ -2526,7 +2526,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 110.49 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2558,7 +2558,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 110.49 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -2710,7 +2710,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 110.49 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2742,7 +2742,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2959,7 +2959,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "400R 0.05% 5ppm/C 0.125W"
+		(property "Value" "400Ω"
 			(at 181.61 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2992,7 +2992,7 @@
 				)
 			)
 		)
-		(property "Description" "Precision Thin-Film Reference Resistor, 400 Ohm, ±0.05%, ±5ppm/°C, 0.125W"
+		(property "Description" "Precision Thin-Film Resistor, ±0.05%, ±5ppm/°C, 0.125W"
 			(at 184.15 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3040,7 +3040,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 110.49 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3072,7 +3072,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 110.49 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3463,7 +3463,7 @@
 				)
 			)
 		)
-		(property "Value" "10R 1%"
+		(property "Value" "10Ω"
 			(at 110.49 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3495,7 +3495,7 @@
 				)
 			)
 		)
-		(property "Description" "10Ω Resistor, ±1%"
+		(property "Description" "Thick-Film Resistor, ±1%, 0.1W"
 			(at 110.49 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3829,7 +3829,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 10V X7R"
 			(at 222.25 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3912,7 +3912,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100nF 10V X7R"
 			(at 207.01 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3985,25 +3985,25 @@
 		(fields_autoplaced yes)
 		(uuid "f9ffb990-9f81-44e2-b6aa-ee50fb72502f")
 		(property "Reference" "C12"
-			(at 170.18 101.5999 0)
+			(at 177.8 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100nF"
-			(at 170.18 104.1399 0)
+		(property "Value" "100nF 100V X7R"
+			(at 177.8 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
